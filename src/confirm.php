@@ -72,13 +72,13 @@
             }
 
             $addressTrim = trim($address);
-            if ($addressTrim === "" || !preg_match('/^[\p{Hiragana}\p{Katakana}\p{Han}a-zA-Z\x{3000}\s]+$/u', $addressTrim)) {
-                $errors[] = "住所はひらがな、カタカナ、漢字、英字のみ使用できます。";
+            if ($addressTrim === "" || !preg_match('/^[\p{Hiragana}\p{Katakana}\p{Han}a-zA-Z0-9\x{3000}\s\-]+$/u', $addressTrim)) {
+                $errors[] = "住所はひらがな、カタカナ、漢字、英字、数字、ハイフンのみ使用できます。";
             }
             ?>
 
             <?php if (!empty($errors)): ?>
-                <div class="error-box">
+                <div class="errors">
                     <?php foreach ($errors as $error): ?>
                         <p><?php echo h($error); ?></p>
                     <?php endforeach; ?>

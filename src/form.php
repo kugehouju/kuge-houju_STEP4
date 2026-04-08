@@ -52,7 +52,7 @@
                 <div class="field">
                     <label for="gender">性別:</label>
                     <div class="input-row">
-                        <select id="gender" name="gender"">
+                        <select id="gender" name="gender">
                             <option value="男性">男性</option>
                             <option value="女性">女性</option>
                             <option value="その他">その他</option>
